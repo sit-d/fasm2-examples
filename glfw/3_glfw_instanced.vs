@@ -8,7 +8,7 @@ uniform ivec3 uDim;
 uniform vec3  uSpacing;
 
 mat4 persp(float fov,float a,float zn,float zf){
-  float f = 1.0/tan(fov*0.3);
+  float f = 1.0/tan(fov*0.5);
   return mat4(
     vec4(f/a,0,0,0),
     vec4(0,f,0,0),
