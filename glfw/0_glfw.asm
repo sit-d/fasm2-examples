@@ -3,7 +3,7 @@ format PE64 NX GUI 5.0
 entry start
 
 include 'win64a.inc'
-include 'globstr.inc'
+include '../conio/globstr.inc'
 GLOBSTR.reuse := 1
 macro fastcall?.inline_string var
 	local data
